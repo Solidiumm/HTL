@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Student
+comment1.params=
+comment1.target=Student()
+comment10.params=
+comment10.target=void\ print()
+comment2.params=neuerName\ neuesGeburtsjahr\ neuesGeschlecht
+comment2.target=Student(java.lang.String,\ int,\ char)
+comment3.params=neuerName
+comment3.target=void\ setName(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getName()
+comment5.params=neuesGeburtsjahr
+comment5.target=void\ setGeburtsjahr(int)
+comment6.params=
+comment6.target=int\ getGeburtsjahr()
+comment7.params=neuesGeschlecht
+comment7.target=void\ setGeschlecht(char)
+comment8.params=
+comment8.target=char\ getGeschlecht()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=11

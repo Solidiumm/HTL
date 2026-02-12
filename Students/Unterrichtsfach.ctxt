@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Unterrichtsfach
+comment0.text=\r\n\ Description\ of\ one\ class.\r\n\ @author\ (Habib)\r\n\ @version\ (10.09.2025)\r\n
+comment1.params=
+comment1.target=Unterrichtsfach()
+comment10.params=
+comment10.target=boolean\ isFreeClass()
+comment11.params=
+comment11.target=void\ print()
+comment2.params=name\ teacher\ numberHoursPerWeek\ freeClass
+comment2.target=Unterrichtsfach(java.lang.String,\ java.lang.String,\ int,\ boolean)
+comment3.params=name
+comment3.target=void\ setName(java.lang.String)
+comment4.params=teacher
+comment4.target=void\ setTeacher(java.lang.String)
+comment5.params=numberHoursPerWeek
+comment5.target=void\ setNumberHoursPerWeek(int)
+comment6.params=freeClass
+comment6.target=void\ setFreeClass(boolean)
+comment7.params=
+comment7.target=java.lang.String\ getName()
+comment8.params=
+comment8.target=java.lang.String\ getTeacher()
+comment9.params=
+comment9.target=int\ getNumberHoursPerWeek()
+numComments=12

@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Quadrat
+comment1.params=
+comment1.target=Quadrat()
+comment10.params=
+comment10.target=void\ print()
+comment2.params=seitenLeange
+comment2.target=Quadrat(int)
+comment3.params=seitenLeange
+comment3.target=void\ setSeitenLeange(int)
+comment4.params=
+comment4.target=int\ getSeitenLeange()
+comment5.params=
+comment5.target=void\ zeichneQuadratMitRand()
+comment6.params=
+comment6.target=void\ zeichneQuadratMitDiagonal()
+comment7.params=hoehe
+comment7.target=void\ zeichneRechtwinkligesDreieck(int)
+comment8.params=hoehe
+comment8.target=void\ zeichneDreieck(int)
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=11

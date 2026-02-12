@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Pyramide
+comment1.params=hoehe\ i
+comment1.target=void\ abstand(int,\ int)
+comment2.params=stern
+comment2.target=void\ sternZeichnen(int)
+comment3.params=hoehe
+comment3.target=void\ zeichneDreieck(int)
+numComments=4

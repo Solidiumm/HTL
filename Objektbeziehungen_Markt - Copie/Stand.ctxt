@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Stand
+comment1.params=
+comment1.target=Stand()
+comment2.params=name\ essen
+comment2.target=Stand(java.lang.String,\ boolean)
+comment3.params=
+comment3.target=java.lang.String\ getName()
+comment4.params=name
+comment4.target=void\ setName(java.lang.String)
+comment5.params=
+comment5.target=boolean\ hasEssen()
+comment6.params=essen
+comment6.target=void\ setEssen(boolean)
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment8.params=
+comment8.target=void\ printStand()
+numComments=9

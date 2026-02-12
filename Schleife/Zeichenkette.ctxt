@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Zeichenkette
+comment0.text=\r\nString\ s\ \=\ "abcdeefnv"\ \ \r\n\ ee\ nicht\ moeglich\ aber\ ist\ das\ das\ langstae\ in\ ganze\ Zeichenkette\r\n\r\nGesucht\:\ Leangster\ Teilstring,\ der\ keine\ gleichen\ aufeinanderfolgenden\ Buchstaben\ \r\nenthaelt\r\n
+comment1.params=
+comment1.target=Zeichenkette()
+comment2.params=
+comment2.target=java.lang.String\ langeStringOhneDopelBuchstabeFinden()
+numComments=3
